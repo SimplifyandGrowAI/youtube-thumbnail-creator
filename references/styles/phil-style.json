@@ -1,0 +1,22 @@
+{
+  "_note": "Phil's style preset. Setup copies this to brand.json next to SKILL.md; edit brand.json, not this file.",
+  "preset": "phil-style",
+  "colors": {
+    "highlight_box": "#E8B931",
+    "highlight_text": "#0E0E10",
+    "dark_background": "#0E0E10",
+    "light_background": "#F5F2EA",
+    "light_text": "#F5F2EA",
+    "headline_on_dark": "#FFFFFF",
+    "headline_on_light": "#0E0E10",
+    "glow": "#188BF6"
+  },
+  "fonts": {
+    "headline": {
+      "name": "Inter",
+      "weight": "Black (900)",
+      "files": []
+    }
+  },
+  "default_cutout": ""
+}

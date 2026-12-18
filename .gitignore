@@ -1,0 +1,7 @@
+# Your personal setup and photos, made on first run. Not shared.
+profile.md
+brand.json
+photos/
+*.png
+*.jpg
+!references/**/*.png
